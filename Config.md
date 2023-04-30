@@ -1,6 +1,4 @@
-# Config
-
-## Default Config
+# Default Config
 ```
 {
   "allowOfflinePayments": true,
@@ -17,7 +15,7 @@
 }
 ```
 
-## Config Explanation
+# Config Explanation
 
 **allowOfflinePayments**: If you want players to be able to /pay players who aren't online, set this to ``true``, otherwise set to ``false``.
 
