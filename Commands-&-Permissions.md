@@ -1,10 +1,8 @@
-# Commands & Permissions
-
 MultiEconomy commands are split into two separate groups, **user** commands and **admin** commands.
 
-## User Commands
+# User Commands
 
-### Pay
+## Pay
 
 **Usage:** ``/pay <player> <amount> [currency]``
 
@@ -14,7 +12,7 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 ***
 
-### Balance
+## Balance
 
 **Usage:** ``/balance [player]``
 
@@ -26,7 +24,7 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 ***
 
-### BalanceTop
+## BalanceTop
 
 **Usage:** ``/balancetop [player]``
 
@@ -38,11 +36,11 @@ MultiEconomy commands are split into two separate groups, **user** commands and 
 
 ***
 
-## Admin Commands
+# Admin Commands
 
 All admin commands are prefixed with the mods base command ``multieconomy``. The base command has the aliases ``multieco, meco``. For the sake of this wiki, I will be using the alias ``meco`` in the usage of the admin commands.
 
-### Help
+## Help
 
 **Usage:** ``/meco help``
 
@@ -52,7 +50,7 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ***
 
-### Add
+## Add
 
 **Usage:** ``/meco add <player> <currency> <amount>``
 
@@ -62,7 +60,7 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ***
 
-### Remove
+## Remove
 
 **Usage:** ``/meco remove <player> <currency> <amount>``
 
@@ -72,7 +70,7 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ***
 
-### Set
+## Set
 
 **Usage:** ``/meco set <player> <currency> <amount>``
 
@@ -82,7 +80,7 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ***
 
-### Clear
+## Clear
 
 **Usage:** ``/meco clear <player> <currency>``
 
@@ -92,7 +90,7 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ***
 
-### Reload
+## Reload
 
 **Usage:** ``/meco reload``
 
@@ -102,9 +100,9 @@ All admin commands are prefixed with the mods base command ``multieconomy``. The
 
 ***
 
-## Extra Permissions
+# Extra Permissions
 
-### Notify
+## Notify
 
 **Permission:** ``multieconomy.admin.notify``
 
