@@ -1,3 +1,20 @@
 **Placeholders are currently only supported on Fabric for Minecraft 1.20+**
 
-Only a few placeholders are currently implemented, with the possibility of more to come if they are wanted:
+_Only a few placeholders are currently implemented, with the possibility of more to come if they are wanted._
+
+**All Placeholders follow the format ``%multieconomy:[PLACEHOLDER]%``. For example, the Default Balance placeholder would be ``%multieconomy:currency%``**
+
+## Default Balance
+
+**Placeholder:** ``currency``
+
+**Description:** Displayers the players default currency value.
+
+***
+## Balance
+
+**Placeholder:** ``currency_<name>``
+
+**Description:** Displayers the players balance for the selected currency.
+
+***
