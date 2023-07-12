@@ -1,4 +1,4 @@
-**Placeholders are currently only supported on Fabric for Minecraft 1.20+**
+**Placeholders are currently only supported on Fabric for Minecraft 1.20+ using [Patbox Placeholder API](https://placeholders.pb4.eu/)**
 
 _Only a few placeholders are currently implemented, with the possibility of more to come if they are wanted._
 
